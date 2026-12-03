@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="152" viewBox="0 0 720 152" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub Metrics — awaiting first update</title>
+  <desc id="desc">The dashboard will appear after the first successful scheduled or manual workflow run.</desc>
+  <rect width="720" height="152" rx="12" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="719" height="151" rx="12" fill="none" stroke="#30363d"/>
+  <text x="24" y="38" fill="#58a6ff" font-family="system-ui,sans-serif" font-weight="600" font-size="22">GitHub Metrics</text>
+  <text x="24" y="73" fill="#c9d1d9" font-family="system-ui,sans-serif" font-size="16">Awaiting the first successful dashboard update.</text>
+  <text x="24" y="106" fill="#8b949e" font-family="system-ui,sans-serif" font-size="13">Profile stats · Languages · Contribution calendar · Code changes · Activity</text>
+</svg>
