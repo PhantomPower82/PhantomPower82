@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 <p align="center">
   <a href="https://gitshine.com/stats/PhantomPower82">
-    <img src="https://gitshine.com/card/PhantomPower82?theme=dark" width="100%" alt="GitHub contribution overview" />
+    <img src="https://gitshine.com/card/PhantomPower82?theme=dark" width="98.5%" alt="GitHub contribution overview" />
   </a>
 </p>
 <p align="center">
