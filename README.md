@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![Dashboard stats of @PhantomPower82](https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=121725112&image_size=auto&color_scheme=dark)](https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=121725112)
+[![GitHub Metrics dashboard](./github-metrics.svg)](https://github.com/PhantomPower82/PhantomPower82/actions/workflows/metrics.yml)
