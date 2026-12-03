@@ -15,4 +15,12 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![GitHub Metrics dashboard](./github-metrics.svg)](https://github.com/PhantomPower82/PhantomPower82/actions/workflows/metrics.yml)
+<p align="center">
+  <a href="https://gitshine.com/stats/PhantomPower82">
+    <img src="https://gitshine.com/card/PhantomPower82?theme=dark" width="100%" alt="GitHub contribution overview" />
+  </a>
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PhantomPower82&amp;theme=github_dark" width="49%" alt="GitHub statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=PhantomPower82&amp;theme=github_dark&amp;utcOffset=8" width="49%" alt="Commit activity by hour (UTC+8)" />
+</p>
